@@ -26,11 +26,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/guangdouzi.serv00.net.ico",
     "slug": "serv00",
     "status": "down",
-    "uptime": "99.86%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.78%",
+    "uptime": "99.85%",
+    "uptimeDay": "92.73%",
+    "uptimeWeek": "98.96%",
+    "uptimeMonth": "99.76%",
+    "uptimeYear": "99.76%",
     "time": 738,
     "timeDay": 846,
     "timeWeek": 712,
@@ -61,7 +61,7 @@
       "2026-06-17": 127,
       "2026-06-16": 9,
       "2026-06-20": 62,
-      "2026-12-17": 0
+      "2026-12-17": 105
     }
   },
   {
