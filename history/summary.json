@@ -25,9 +25,9 @@
     "url": "https://guangdouzi.serv00.net",
     "icon": "https://icons.duckduckgo.com/ip3/guangdouzi.serv00.net.ico",
     "slug": "serv00",
-    "status": "up",
+    "status": "down",
     "uptime": "99.76%",
-    "uptimeDay": "55.91%",
+    "uptimeDay": "67.64%",
     "uptimeWeek": "88.95%",
     "uptimeMonth": "97.46%",
     "uptimeYear": "99.57%",
@@ -63,7 +63,8 @@
       "2026-06-20": 62,
       "2026-12-17": 184,
       "2026-12-18": 295,
-      "2026-12-20": 635
+      "2026-12-20": 635,
+      "2026-12-21": 0
     }
   },
   {
