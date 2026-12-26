@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 210,
-    "timeDay": 137,
-    "timeWeek": 174,
-    "timeMonth": 194,
+    "timeDay": 136,
+    "timeWeek": 168,
+    "timeMonth": 192,
     "timeYear": 207,
     "dailyMinutesDown": {
       "2026-02-24": 54,
@@ -25,16 +25,16 @@
     "url": "https://guangdouzi.serv00.net",
     "icon": "https://icons.duckduckgo.com/ip3/guangdouzi.serv00.net.ico",
     "slug": "serv00",
-    "status": "down",
-    "uptime": "99.64%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "79.61%",
-    "uptimeMonth": "94.21%",
-    "uptimeYear": "99.30%",
+    "status": "up",
+    "uptime": "99.63%",
+    "uptimeDay": "97.18%",
+    "uptimeWeek": "79.20%",
+    "uptimeMonth": "94.12%",
+    "uptimeYear": "99.29%",
     "time": 741,
-    "timeDay": 604,
-    "timeWeek": 673,
-    "timeMonth": 719,
+    "timeDay": 631,
+    "timeWeek": 671,
+    "timeMonth": 717,
     "timeYear": 749,
     "dailyMinutesDown": {
       "2026-01-08": 108,
@@ -68,7 +68,7 @@
       "2026-12-22": 370,
       "2026-12-23": 129,
       "2026-12-24": 342,
-      "2026-12-26": 0
+      "2026-12-26": 41
     }
   },
   {
@@ -83,10 +83,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 456,
-    "timeDay": 440,
-    "timeWeek": 331,
-    "timeMonth": 372,
-    "timeYear": 403,
+    "timeDay": 339,
+    "timeWeek": 317,
+    "timeMonth": 368,
+    "timeYear": 402,
     "dailyMinutesDown": {}
   },
   {
@@ -102,8 +102,8 @@
     "uptimeYear": "99.98%",
     "time": 193,
     "timeDay": 133,
-    "timeWeek": 158,
-    "timeMonth": 195,
+    "timeWeek": 155,
+    "timeMonth": 193,
     "timeYear": 187,
     "dailyMinutesDown": {
       "2026-01-26": 23,
